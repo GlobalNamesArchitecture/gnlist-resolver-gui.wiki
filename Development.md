@@ -4,7 +4,7 @@
 
 ### Topics
 
-* Tour of existing [prototype](http://listresolver.globalnames.org)
+* ~~Tour of existing [prototype](http://listresolver.globalnames.org)~~
 * Known shortcomings
     * no Excel download
     * no documentation
