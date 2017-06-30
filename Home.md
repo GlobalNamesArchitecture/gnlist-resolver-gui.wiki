@@ -1,1 +1,3 @@
-Welcome to the gnlist-resolver-gui wiki!
+# Global Names List Resolver Wiki
+
+[Development](Development)
