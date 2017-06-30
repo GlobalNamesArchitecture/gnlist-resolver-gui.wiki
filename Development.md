@@ -10,7 +10,7 @@
     * no documentation
     * almost no error handling
 * Client goals
-    * @wouteraddink input
+    * ~~@wouteraddink input~~
 * Tools for the project
     * [repository](https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui)
     * [issues tools (Zenhub)](https://github.com/marketplace/zenhub)
@@ -18,7 +18,8 @@
 * Project development goals for 4 weeks
     * Moving to new [gnindex api](https://github.com/GlobalNamesArchitecture/gnindex) for scalability and speed
     * Reintroducing existing functionality with fixed shortcomings
-    * @joshuaclayton estimates
+    * Moving to Material Design
+    * Adding internationalization
 * How to proceed?
-    * starting from empty repo or modifying prototype
-    * 
+    * cloning old repo, and refactoring
+    * every iteration ends with a working, publicly accessible version
