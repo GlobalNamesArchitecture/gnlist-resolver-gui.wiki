@@ -1,3 +1,3 @@
 # Global Names List Resolver Wiki
 
-[Development](/Development)
+[Development](Development)
