@@ -39,11 +39,10 @@
     * Use CoL 2017 (will do [#12])
     * Link terms we use in headers to the corresponding DarwinCore terms or custom descriptions ([#19])
 
-[#13] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/13
-[#14] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/14
-[#15] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/15
-[#16] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/16
-[#17] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/17
-[#13] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/13
-[#13] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/13
-[#13] https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/13
+[#13]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/13
+[#14]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/14
+[#15]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/15
+[#16]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/16
+[#17]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/17
+[#18]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/18
+[#19]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/19
