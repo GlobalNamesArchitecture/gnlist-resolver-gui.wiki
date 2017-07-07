@@ -39,6 +39,7 @@
     * Use CoL 2017 (will do [#12])
     * Link terms we use in headers to the corresponding DarwinCore terms or custom descriptions ([#19])
 
+[#12]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/12
 [#13]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/13
 [#14]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/14
 [#15]: https://github.com/GlobalNamesArchitecture/gnlist-resolver-gui/issues/15
