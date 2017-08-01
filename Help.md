@@ -1,2 +1,3 @@
-# Help for Scientific Name parser
-[Development](Development)
+# Scientific Name List Resolver
+
+## Introduction
