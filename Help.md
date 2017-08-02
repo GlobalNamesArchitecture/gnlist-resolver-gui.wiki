@@ -63,7 +63,7 @@ TaxonId|kingdom|subkingdom|phylum|subphylum|superclass|class|subclass|cohort|sup
 136022|Animalia||Pogonophora|||Frenulata|||||||||||||||||||Webb, 1969
 565443|Animalia||Tardigrada|||Eutardigrada||||Parachela|||Macrobiotoidea|Macrobiotidae||||Macrobiotus|||harmsworthi|obscurus|||Dastych, 1985
 
-More examples can be found in [spec/files][files] directory
+You can take and modify [example files][files] to suite your needs
 
 ### Output file format
 
