@@ -20,7 +20,7 @@ IPNI, ZooBank etc)
 
 * Get a break, and watch statistics of your match updated dynamically.
 
-* When all is done (of after pushing a `Cancel` button) download results of the match in CSV or Excel format
+* When all is done (of after pushing the `Cancel` button) download results of the match in CSV or Excel format
 
 ## Supported Terms for the Headers
 
