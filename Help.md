@@ -74,7 +74,7 @@ section
 
 [specificEpithet](http://rs.tdwg.org/dwc/terms/specificEpithet)
 
-subSpecies
+subSpecificEpithet
 
 variety
 
