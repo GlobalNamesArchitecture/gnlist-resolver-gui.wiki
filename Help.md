@@ -82,7 +82,7 @@ form
 
 ## Input file format
 
-- Comma Separated File with names of fields in first row.
+- Comma Separated File with names of fields in the first row.
 - Columns can be separated by **tab**, **comma** or **semicolon**
 - At least some columns should have recognizable fields
 
