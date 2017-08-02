@@ -1,6 +1,84 @@
-# Scientific Name List Resolver
+# Scientific Names List Resolver
 
 ## Introduction
+
+``gnlist-resolver-gui`` or ``Scientific Names List Resolver`` is an app, that allows you to upload a file containing scientific names and match it with scientific names from a data set (for example Catalogue of Life,
+IPNI, ZooBank etc)
+
+## Usage
+
+* Prepare your file by saving in CSV format using UTF-8 encoding. There are several supported formats for a file, and there is a good chance that you will only need to change headers according to the list of [supported terms](#supported-terms-for-headers).
+
+* Upload the file
+
+* Check the headers. The headers recognized by the app will appear with a green background. All other headers will ignored by the matching process. You can delete erroneous matches, or add a new match. Note that there are two possible workflows:
+
+    1. The name is given as a single string (`scientificName` term is present)
+    2. The name is split into parts (`genus`, `species` etc terms are present)
+
+* Pick a source that you want to use for name matching and select other settings, if available
+
+* Get a break, and watch statistics of your match updated dynamically.
+
+* When all is done (of after pushing a `Cancel` button) download results of the match in CSV or Excel format
+
+## Supported Terms for the Headers
+
+[taxonId](http://rs.tdwg.org/dwc/terms/taxonID)
+
+[scientificName](http://rs.tdwg.org/dwc/terms/scientificName)
+
+[scientificNameAuthorship](http://rs.tdwg.org/dwc/terms/scientificNameAuthorship)
+
+[taxonrank](http://rs.tdwg.org/dwc/terms/taxonRank)
+
+[kingdom](http://rs.tdwg.org/dwc/terms/kingdom)
+
+subKingdom
+
+[phylum](http://rs.tdwg.org/dwc/terms/phylum)
+
+subPhylum
+
+superClass
+
+[class](http://rs.tdwg.org/dwc/terms/class)
+
+subClass
+
+cohort
+
+superOrder
+
+[order](http://rs.tdwg.org/dwc/terms/order)
+
+subOrder
+
+infraOrder
+
+superFamily
+
+[family](http://rs.tdwg.org/dwc/terms/family)
+
+subFamily
+
+tribe
+
+subTribe
+
+[genus](http://rs.tdwg.org/dwc/terms/genus)
+
+subGenus
+
+section
+
+[specificEpithet](http://rs.tdwg.org/dwc/terms/specificEpithet)
+
+subSpecies
+
+variety
+
+form
 
 ## Input file format
 
