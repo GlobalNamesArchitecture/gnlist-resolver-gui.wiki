@@ -146,7 +146,7 @@ You can take and modify [example files][files] to suite your needs
 
 ### Output file format
 
-[Output][output] includes following fields:
+[Output][output] includes the following fields:
 
 Field                | Description
 ---------------------|-----------------------------------------------------------
