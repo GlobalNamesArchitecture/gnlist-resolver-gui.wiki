@@ -80,3 +80,7 @@ matchedRank          | corresponding rank from the data source
 matchType            | what kind of match it is
 editDistance         | for fuzzy-matching -- how many characters differ between checklist and data source name
 score                | heuristic score from 0 to 1 where 1 is a good match, 0.5 match requires further human investigation
+
+
+[files]:  https://github.com/GlobalNamesArchitecture/gn_list_resolver/tree/master/spec/files
+[output]: https://github.com/GlobalNamesArchitecture/gn_list_resolver/tree/master/spec/files/output-example.csv
