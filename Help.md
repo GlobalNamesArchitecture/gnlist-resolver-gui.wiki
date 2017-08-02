@@ -14,7 +14,7 @@ IPNI, ZooBank etc)
 * Check the headers. The headers recognized by the app will appear with a green background. All other headers will ignored by the matching process. You can delete erroneous matches, or add a new match. Note that there are two possible workflows:
 
     1. The name is given as a single string (`scientificName` term is present)
-    2. The name is split into parts (`genus`, `species` etc terms are present)
+    2. The name is split into parts (`genus`, `specificEpithet` terms are present)
 
 * Pick a source that you want to use for name matching and select other settings, if available
 
