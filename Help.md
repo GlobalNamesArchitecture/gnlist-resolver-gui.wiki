@@ -7,7 +7,7 @@ IPNI, ZooBank etc)
 
 ## Usage
 
-* Prepare your file by saving in CSV format using UTF-8 encoding. There are several supported formats for a file, and there is a good chance that you will only need to change headers according to the list of [supported terms](#supported-terms-for-the-headers).
+* Prepare your file by saving in CSV format using UTF-8 encoding. There are several [supported formats](#input-file-format) for a file, and there is a good chance that you will only need to change headers according to the list of [supported terms](#supported-terms-for-the-headers).
 
 * Upload the file
 
