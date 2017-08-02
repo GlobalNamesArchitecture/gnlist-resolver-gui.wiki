@@ -24,7 +24,7 @@ IPNI, ZooBank etc)
 
 ## Supported Terms for the Headers
 
-[taxonId](http://rs.tdwg.org/dwc/terms/taxonID)
+[taxonID](http://rs.tdwg.org/dwc/terms/taxonID)
 
 [scientificName](http://rs.tdwg.org/dwc/terms/scientificName)
 
