@@ -2,7 +2,7 @@
 
 ## Introduction
 
-``gnlist-resolver-gui`` or ``Scientific Names List Resolver`` is an app, that allows you to upload a file containing scientific names and match it with scientific names from a data set (for example Catalogue of Life,
+``gnlist-resolver-gui`` or ``Scientific Names List Resolver`` is an app that allows you to upload a file containing scientific names and match it with scientific names from a data set (for example Catalogue of Life,
 IPNI, ZooBank etc)
 
 ## Usage
