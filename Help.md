@@ -9,7 +9,7 @@ IPNI, ZooBank etc)
 
 * It allows to compare large lists of names (up to 100,000 names) all at the same time and returns result either in CSV or Excel-compatible XLSX format
 
-* It returns important statistics about the match -- was if exact or fuzzy, edit distance for fuzzy matches,
+* It returns important statistics about the match -- was it exact or fuzzy, edit distance for fuzzy matches,
 confidence score for the match, classification and id from another resource (if they are available)
 
 * For fuzzy match in XLSX format it highlights the difference between matched names
