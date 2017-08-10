@@ -84,7 +84,7 @@ form
 
 - Comma Separated File with names of fields in the first row.
 - Columns can be separated by **tab**, **comma** or **semicolon**
-- At least some columns should have recognizable fields
+- At least some columns should have recognizable fields, unused fields won't hurt the process
 - Comma or semicolon-separated values need to be bordered by **double quotes** if there are commas or semicolons inside the value
 
 `taxonID` `kingdom` `phylum` `class` `order` `family` `genus` `species`
