@@ -153,13 +153,15 @@ Field                | Description
 taxonID              | original ID attached to a name in the checklist
 scientificName       | name from the checklist
 matchedScientificName| name matched from the GN Reolver data source
+inputCanonicalForm | canonical form of the input name
 matchedCanonicalForm | canonical form of the matched name
+editDistance         | for fuzzy-matching -- how many characters differ between checklist and data source name
 rank                 | rank from the source (if it was given/inferred)
 matchedRank          | corresponding rank from the data source
 matchType            | what kind of match it is
-editDistance         | for fuzzy-matching -- how many characters differ between checklist and data source name
 score                | heuristic score from 0 to 1 where 1 is a good match, 0.5 match requires further human investigation
-
+matchTaxonID         | the ID of matched name
+classification       | a hierarchy path for the matched name
 
 [files]:  https://github.com/GlobalNamesArchitecture/gn_list_resolver/tree/master/spec/files
 [output]: https://github.com/GlobalNamesArchitecture/gn_list_resolver/tree/master/spec/files/output-example.csv
