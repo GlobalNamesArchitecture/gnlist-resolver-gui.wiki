@@ -5,6 +5,17 @@
 ``gnlist-resolver-gui`` or ``Scientific Names List Resolver`` is an app that allows you to upload a file containing scientific names and match it with scientific names from a data set (for example Catalogue of Life,
 IPNI, ZooBank etc)
 
+## Features
+
+* It allows to compare large lists of names (up to 100,000 names) all at the same time and returns result either in CSV or Excel-compatible XLSX format
+
+* It returns important statistics about the match -- was if exact or fuzzy, edit distance for fuzzy matches,
+confidence score for the match, classification and id from another resource (if they are available)
+
+* For fuzzy match in XLSX format it highlights the difference between matched names
+
+![Highlights for fuzzy matches](https://raw.githubusercontent.com/GlobalNamesArchitecture/gnlist-resolver-gui/master/src/static/img/fuzzy-match.png)
+
 ## Usage
 
 * Prepare your file by saving in CSV format using UTF-8 encoding. There are several [supported formats](#input-file-format) for a file, and there is a good chance that you will only need to change headers according to the list of [supported terms](#supported-terms-for-the-headers).
