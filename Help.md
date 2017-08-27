@@ -18,7 +18,7 @@ confidence score for the match, classification and id from another resource (if 
 
 ## Usage
 
-* Prepare your file by saving in CSV format using UTF-8 encoding. There are several [supported formats](#input-file-format) for a file, and there is a good chance that you will only need to change headers according to the list of [supported terms](#supported-terms-for-the-headers).
+* Prepare your file by saving in CSV format using UTF-8 encoding. There are several [supported formats](#input-file-format) for a file, and there is a good chance that you will only need to change headers according to the list of [supported terms](#supported-terms-for-the-headers). When names are represented as one string, modify capitalizations of the string to correspond to nomenclatural rules (for example convert `ECHINISCOIDES Sigismundi Groenlandicus KRISTENSEN and HALLAS, 1980` to `Echiniscoides sigismundi groenlandicus KRISTENSEN and HALLAS, 1980`). Note that the authors names might be capitalized.
 
 * Upload the file
 
